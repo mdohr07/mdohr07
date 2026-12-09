@@ -35,7 +35,15 @@ I'm currently looking for a junior frontend or fullstack role, ideally somewhere
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/mdohr07/react-recipe-page"><b>React Recipe Page</b></a><br>
+
+  <p align="center"><b>Working on</b>
+    <i><a href="https://github.com/mdohr07/hex-alone">Hex Alone</a><br>
+    A virtual tabletop for solo TTRPGs made with React.</i>
+  <br/> <sub>. . . . . . . . . . . . . . .</sub>
+  </p>
+   
+  
+  <p align="center"><a href="https://github.com/mdohr07/react-recipe-page"><b>React Recipe Page</b></a><br>
   A recipe app built with React and TypeScript, focused on clean component structure and accessible markup.<br>
   <sub>React · TypeScript · Vite · DaisyUI</sub><br><br>
 </p>
